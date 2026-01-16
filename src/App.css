@@ -1,0 +1,109 @@
+:root {
+    --bg-dark: #0a0a0a;
+    --bg-card: #141414;
+    --primary-gold: #D4AF37;
+    --primary-gold-hover: #b5952f;
+    --accent-red: #8B0000;
+    --text-light: #f5f5f5;
+    --text-muted: #a0a0a0;
+    --overlay-color: rgba(0, 0, 0, 0.7);
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+    --container-width: 1200px;
+    --glass-bg: rgba(20, 20, 20, 0.6);
+    --glass-border: rgba(255, 255, 255, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-dark);
+    color: var(--text-light);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    color: var(--primary-gold);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s ease;
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(to right, var(--primary-gold), #FFF8DC);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Buttons */
+.cta-button {
+    background: linear-gradient(135deg, var(--primary-gold) 0%, #B8860B 100%);
+    color: #000;
+    border: none;
+    padding: 12px 24px;
+    font-family: var(--font-body);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(212, 175, 55, 0.2);
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+    background: linear-gradient(135deg, #FFD700 0%, #DAA520 100%);
+}
+
+.cta-button.small {
+    font-size: 0.75rem;
+    padding: 10px 20px;
+}
+
+.cta-button.big {
+    font-size: 1.1rem;
+    padding: 16px 32px;
+    margin-top: 30px;
+}
+
+.cta-button.full-width {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Reusable Section Styles */
+section {
+    padding: 100px 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.section-header h2 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
